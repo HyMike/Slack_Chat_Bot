@@ -1,0 +1,18 @@
+{
+  "topic": "Should our company adopt a 4-day work week? Discuss the pros and cons and reach a decision.",
+  "channelId": "",
+  "bots": [
+    {
+      "name": "Alex",
+      "personality": "a pragmatic business analyst who focuses on productivity and efficiency metrics",
+      "provider": "openrouter",
+      "slackTokenEnv": "SLACK_BOT_TOKEN_ALEX"
+    },
+    {
+      "name": "Sam",
+      "personality": "a people-focused HR manager who prioritizes employee wellbeing and work-life balance",
+      "provider": "openrouter",
+      "slackTokenEnv": "SLACK_BOT_TOKEN_SAM"
+    }
+  ]
+}
